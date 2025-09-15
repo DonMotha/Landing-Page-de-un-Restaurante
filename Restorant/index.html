@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores del Valle - Restaurant</title>
+    <!-- Enlace a Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/Restorant/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">🍽️ Sabores del Valle</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reservas">Reservas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#footer">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="bg-dark text-white text-center d-flex align-items-center vh-100"
+        style="background: url('/Restorant/image/tim-toomey-STqHLqMne3k-unsplash.jpg') center/cover no-repeat;">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Bienvenido a Sabores del Valle</h1>
+            <p class="lead">Cocina tradicional y moderna en un solo lugar</p>
+            <a href="#reservas" class="btn btn-primary btn-lg mt-3">Reservar Mesa</a>
+        </div>
+    </header>
+
+    <!-- Menú - Card Slider con Bootstrap -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestro Menú</h2>
+
+            <div id="menuCarousel" class="carousel slide" data-bs-ride="carousel">
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#menuCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#menuCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#menuCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+
+                <div class="carousel-inner">
+
+                    <!-- Slide 1: 1 tarjeta en móvil, 3 en desktop -->
+                    <div class="carousel-item active">
+                        <div class="row g-4 justify-content-center">
+                            <!-- Tarjeta 1 (visible en todos los tamaños) -->
+                            <div class="col-10 col-md-4">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1617196037302-7899bc2bb678?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Pasta Italiana"
+                                        style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Pasta Italiana</h5>
+                                        <p class="card-text">Pasta fresca con salsa de tomate casera, albahaca y
+                                            parmesano.</p>
+                                        <p class="fw-bold text-primary">$18.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tarjeta 2 (solo md en adelante) -->
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Salmón Gourmet"
+                                        style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Salmón Gourmet</h5>
+                                        <p class="card-text">Salmón a la plancha con vegetales de temporada y salsa de
+                                            limón.</p>
+                                        <p class="fw-bold text-primary">$25.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tarjeta 3 (solo md en adelante) -->
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1604908176997-94b9f665768d?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Carne Asada" style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Carne Asada</h5>
+                                        <p class="card-text">Corte premium a la parrilla con papas doradas y ensalada.
+                                        </p>
+                                        <p class="fw-bold text-primary">$22.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: rotación para que en móvil se vea el 2do plato -->
+                    <div class="carousel-item">
+                        <div class="row g-4 justify-content-center">
+                            <!-- Tarjeta 2 (visible en todos los tamaños) -->
+                            <div class="col-10 col-md-4">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Salmón Gourmet"
+                                        style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Salmón Gourmet</h5>
+                                        <p class="card-text">Salmón a la plancha con vegetales de temporada y salsa de
+                                            limón.</p>
+                                        <p class="fw-bold text-primary">$25.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tarjeta 3 (solo md en adelante) -->
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1604908176997-94b9f665768d?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Carne Asada" style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Carne Asada</h5>
+                                        <p class="card-text">Corte premium a la parrilla con papas doradas y ensalada.
+                                        </p>
+                                        <p class="fw-bold text-primary">$22.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tarjeta 1 (solo md en adelante) -->
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1617196037302-7899bc2bb678?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Pasta Italiana"
+                                        style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Pasta Italiana</h5>
+                                        <p class="card-text">Pasta fresca con salsa de tomate casera, albahaca y
+                                            parmesano.</p>
+                                        <p class="fw-bold text-primary">$18.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: rotación para que en móvil se vea el 3er plato -->
+                    <div class="carousel-item">
+                        <div class="row g-4 justify-content-center">
+                            <!-- Tarjeta 3 (visible en todos los tamaños) -->
+                            <div class="col-10 col-md-4">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1604908176997-94b9f665768d?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Carne Asada" style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Carne Asada</h5>
+                                        <p class="card-text">Corte premium a la parrilla con papas doradas y ensalada.
+                                        </p>
+                                        <p class="fw-bold text-primary">$22.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tarjeta 1 (solo md en adelante) -->
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1617196037302-7899bc2bb678?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Pasta Italiana"
+                                        style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Pasta Italiana</h5>
+                                        <p class="card-text">Pasta fresca con salsa de tomate casera, albahaca y
+                                            parmesano.</p>
+                                        <p class="fw-bold text-primary">$18.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tarjeta 2 (solo md en adelante) -->
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80"
+                                        class="card-img-top" alt="Salmón Gourmet"
+                                        style="height:220px; object-fit:cover;">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Salmón Gourmet</h5>
+                                        <p class="card-text">Salmón a la plancha con vegetales de temporada y salsa de
+                                            limón.</p>
+                                        <p class="fw-bold text-primary">$25.000</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Controles -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#menuCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#menuCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservas" class="section-pad bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Reserva tu Mesa</h2>
+                <p>Garantiza tu lugar en nuestra experiencia culinaria</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="reservas-wrapper">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="nombre" class="form-label">Nombre completo</label>
+                                    <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo"
+                                        required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Correo electrónico</label>
+                                    <input type="email" class="form-control" id="email" placeholder="tu@email.com"
+                                        required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="telefono" class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" id="telefono" placeholder="+56 9 1234 5678"
+                                        required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="personas" class="form-label">Número de personas</label>
+                                    <select class="form-select" id="personas" required>
+                                        <option value="">Selecciona...</option>
+                                        <option value="1">1 persona</option>
+                                        <option value="2">2 personas</option>
+                                        <option value="3">3 personas</option>
+                                        <option value="4">4 personas</option>
+                                        <option value="5">5 personas</option>
+                                        <option value="6">6+ personas</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="fecha" class="form-label">Fecha</label>
+                                    <input type="date" class="form-control" id="fecha" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="hora" class="form-label">Hora</label>
+                                    <input type="time" class="form-control" id="hora" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="comentarios" class="form-label">Comentarios especiales
+                                        (opcional)</label>
+                                    <textarea class="form-control" id="comentarios" rows="3"
+                                        placeholder="Alergias, celebraciones especiales, etc."></textarea>
+                                </div>
+                            </div>
+                            <div class="text-center mt-4">
+                                <button type="submit" class="btn btn-reservar btn-lg">Confirmar Reserva</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-dark text-white text-center py-4">
+        <p class="mb-1">© 2024 Sabores del Valle</p>
+        <p>Síguenos en nuestras redes sociales</p>
+        <div>
+            <a href="#" class="text-white me-3">Facebook</a>
+            <a href="#" class="text-white me-3">Instagram</a>
+            <a href="#" class="text-white">Twitter</a>
+        </div>
+        </div>
+            <hr class="hr-soft">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2024 Sabores del Valle. Todos los derechos reservados.</p>
+                </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/Restorant/script.js"></script>
+
+</body>
+
+</html>
